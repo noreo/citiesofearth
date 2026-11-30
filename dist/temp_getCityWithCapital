@@ -1,0 +1,493 @@
+function getCity(j, c, cc, lc, lcc, x, y) {
+
+}
+
+# getCity(jcities, "Kabul", "Afghanistan", "Ciudad Juarez", "", 2.6, 3.6);
+
+getCity(jcities, "Tirana", "Albania", "San Antonio", "", 3.5, 3.3);
+
+# getCity(jcities, "Alger", "Algeria", "", "", 0, 0);
+
+# getCity(jcities, "Fagatogo", "American Samoa", "", "", 0, 0);
+
+# getCity(jcities, "Andorra la Vella", "Andorra", "", "", 0, 0);
+
+# getCity(jcities, "Luanda", "Angola", "", "", 0, 0);
+
+# getCity(jcities, "The Valley", "Anguilla", "", "", 0, 0);
+
+# getCity(jcities, "null", "Antarctica", "", "", 0, 0);
+
+getCity(jcities, "Saint John's", "Antigua and Barbuda", "Port-of-Spain", "", 1.3, 1.1);
+
+# getCity(jcities, "Buenos Aires", "Argentina", "", "", 0, 0);
+
+getCity(jcities, "Yerevan", "Armenia", "Tashkent", "", 3.4, 7.6);
+
+getCity(jcities, "Oranjestad", "Aruba", "Mogadishu", "", 1.1, 1.2);
+
+# getCity(jcities, "Canberra", "Australia", "", "", 0, 0);
+
+getCity(jcities, "Vienna", "Austria", "Skopje", "", 2.3, 7.6);
+
+getCity(jcities, "Baku", "Azerbaijan", "Athens", "", 3.4, 5.1);
+
+# getCity(jcities, "Nassau", "Bahamas", "", "", 0, 0);
+
+# getCity(jcities, "al-Manama", "Bahrain", "", "", 0, 0);
+
+getCity(jcities, "Dhaka", "Bangladesh", "Khulna", "", 1.9, 2.2);
+
+# getCity(jcities, "Bridgetown", "Barbados", "", "", 0, 0);
+
+getCity(jcities, "Minsk", "Belarus", "Sofia", "", 2.8, 5.7);
+
+getCity(jcities, "Brussels", "Belgium", "Canberra", "", 1.8, 5.2);
+
+getCity(jcities, "Belmopan", "Belize", "Santo Domingo", "", 0.6, 1.3);
+
+getCity(jcities, "Porto-Novo", "Benin", "Phnom Penh", "", 2, 3.2);
+
+getCity(jcities, "Hamilton", "Bermuda", "Nukualofa", "", 1.2, 2.2);
+
+# getCity(jcities, "Thimphu", "Bhutan", "", "", 0, 0);
+
+getCity(jcities, "La Paz", "Bolivia", "Johannesburg", "", 1.9, 3.2);
+
+getCity(jcities, "Sarajevo", "Bosnia and Herzegovina", "Dallas", "", 2.7, 6.8);
+
+getCity(jcities, "Gaborone", "Botswana", "Leon", "", 1.6, -0.3);
+
+# getCity(jcities, "null", "Bouvet Island", "", "", 0, 0);
+
+# getCity(jcities, "Brasília", "Brazil", "", "", 0, 0);
+
+# getCity(jcities, "null", "British Indian Ocean Territory", "", "", 0, 0);
+
+getCity(jcities, "Bandar Seri Begawan", "Brunei", "Melekeok", "", 1.8, 1.3);
+
+# getCity(jcities, "Sofia", "Bulgaria", "", "", 0, 0);
+
+getCity(jcities, "Ouagadougou", "Burkina Faso", "Bamako", "", 1.8, 3.1);
+
+getCity(jcities, "Bujumbura", "Burundi", "Port-au-Prince", "", 2.1, 3.5);
+
+getCity(jcities, "Phnom Penh", "Cambodia", "Bangkok", "", 1.3, 2.2);
+
+getCity(jcities, "Yaound", "Cameroon", "Benin City", "", 1.8, 02.2;
+
+getCity(jcities, "Ottawa", "Canada", "Pittsburgh", "", 3.1, 5.7);
+
+getCity(jcities, "Praia", "Cape Verde", "Dakar", "", 1.5, 1.4);
+
+getCity(jcities, "George Town", "Cayman Islands", "Porto-Novo", "", 1.2, 1.7);
+
+# getCity(jcities, "Bangui", "Central African Republic", "", "", 0, 0);
+
+# getCity(jcities, "N'Djam", "Chad", "", "", 0, 0);
+
+getCity(jcities, "Santiago", "Chile", "Nicosia", "", 1.1, 2.7);
+
+getCity(jcities, "Beijing", "China", "Tianjin", "", 2.1, 1.9);
+
+# getCity(jcities, "Flying Fish Cove", "Christmas Island", "", "", 0, 0);
+
+# getCity(jcities, "West Island", "Cocos (Keeling) Islands", "", "", 0, 0);
+
+# getCity(jcities, "Santaf", "Colombia", "", "", 0, 0);
+
+# getCity(jcities, "Moroni", "Comoros", "", "", 0, 0);
+
+getCity(jcities, "Brazzaville", "Congo", "Kinshasa", "", 2.4, 3.6);
+
+# getCity(jcities, "Avarua", "Cook Islands", "", "", 0, 0);
+
+# getCity(jcities, "San José", "Costa Rica", "", "", 0, 0);
+
+getCity(jcities, "Zagreb", "Croatia", "Louisville", "", 2.3, 7.3);
+
+# getCity(jcities, "La Habana", "Cuba", "", "", 0, 0);
+
+# getCity(jcities, "Nicosia", "Cyprus", "", "", 0, 0);
+
+# getCity(jcities, "Praha", "Czech Republic", "", "", 0, 0);
+
+# getCity(jcities, "Copenhagen", "Denmark", "", "", 0, 0);
+
+getCity(jcities, "Djibouti", "Djibouti", "Al Hudaydah", "", 2.5, 5.3);
+
+# getCity(jcities, "Roseau", "Dominica", "", "", 0, 0);
+
+# getCity(jcities, "Santo Domingo de Guzm", "Dominican Republic", "", "", 0, 0);
+
+# getCity(jcities, "Dili", "East Timor", "", "", 0, 0);
+
+getCity(jcities, "Quito", "Ecuador", "Durban", "", 2.3, 3.7);
+
+# getCity(jcities, "Cairo", "Egypt", "", "", 0, 0);
+
+getCity(jcities, "San Salvador", "El Salvador", "Kaduna", "", 2.1, 4.9);
+
+# getCity(jcities, "London", "England", "", "", 0, 0);
+
+# getCity(jcities, "Malabo", "Equatorial Guinea", "", "", 0, 0);
+
+getCity(jcities, "Asmara", "Eritrea", "", "", 0, 0);
+
+getCity(jcities, "Tallinn", "Estonia", "Bratislava", "", 2.5, 5.1);
+
+getCity(jcities, "Addis Abeba", "Ethiopia", "Maputo", "", 1.8, 3.3);
+
+# getCity(jcities, "Stanley", "Falkland Islands", "", "", 0, 0);
+
+# getCity(jcities, "Tórshavn", "Faroe Islands", "", "", 0, 0);
+
+getCity(jcities, "Suva", "Fiji Islands", "Pago Pago", "", 1, 1.8);
+
+getCity(jcities, "Helsinki", "Finland", "Vienna", "", 2.8, 5.2);
+
+# getCity(jcities, "Paris", "France", "", "", 0, 0);
+
+# getCity(jcities, "Cayenne", "French Guiana", "", "", 0, 0);
+
+# getCity(jcities, "Papeete", "French Polynesia", "", "", 0, 0);
+
+# getCity(jcities, "null", "French Southern territories", "", "", 0, 0);
+
+getCity(jcities, "Libreville", "Gabon", "Rangoon", "", 1.7, 2.2);
+
+# getCity(jcities, "Banjul", "Gambia", "", "", 0, 0);
+
+getCity(jcities, "Tbilisi", "Georgia", "Bishkek", "", 2.9, 7.1);
+
+getCity(jcities, "Berlin", "Germany", "Canberra", "", 1.8, 6.1);
+
+# getCity(jcities, "Accra", "Ghana", "", "", 0, 0);
+
+# getCity(jcities, "Gibraltar", "Gibraltar", "", "", 0, 0);
+
+getCity(jcities, "Athens", "Greece", "Fez", "", 2.5, 5.7);
+
+# getCity(jcities, "Nuuk", "Greenland", "", "", 0, 0);
+
+# getCity(jcities, "Saint George's", "Grenada", "", "", 0, 0);
+
+getCity(jcities, "Basse-terre", "Guadeloupe", "Saint John's", "", 1.5, 1.3);
+
+# getCity(jcities, "Aga", "Guam", "", "", 0, 0);
+
+# getCity(jcities, "Ciudad de Guatemala", "Guatemala", "", "", 0, 0);
+
+getCity(jcities, "Conakry", "Guinea", "Monrovia", "", 2, 3);
+
+# getCity(jcities, "Bissau", "Guinea-Bissau", "", "", 0, 0);
+
+getCity(jcities, "Georgetown", "Guyana", "Paramaribo", "", 1.8, 2.4);
+
+# getCity(jcities, "Port-au-Prince", "Haiti", "", "", 0, 0);
+
+# getCity(jcities, "null", "Heard Island and McDonald Islands", "", "", 0, 0);
+
+# getCity(jcities, "Citt", "Holy See (Vatican City State)", "", "", 0, 0);
+
+# getCity(jcities, "Tegucigalpa", "Honduras", "", "", 0, 0);
+
+# getCity(jcities, "Victoria", "Hong Kong", "", "", 0, 0);
+
+# getCity(jcities, "Budapest", "Hungary", "", "", 0, 0);
+
+# getCity(jcities, "Reykjavík", "Iceland", "", "", 0, 0);
+
+getCity(jcities, "New Delhi", "India", "Kanpur", "", 2.3, 3.5);
+
+# getCity(jcities, "Jakarta", "Indonesia", "", "", 0, 0);
+
+getCity(jcities, "Tehran", "", "San Bernardino", "USA", 2, 6.2);
+
+getCity(jcities, "Baghdad", "Iraq", "Ahvaz", "", 2.1, 4.4);
+
+getCity(jcities, "Dublin", "Ireland", "Leeds", "", 1.3, 3.3);
+
+getCity(jcities, "Jerusalem", "Israel", "Los Angeles", "", 3.2, 6.3);
+
+getCity(jcities, "Rome", "Italy", "Adana", "", 2.5, 5.5);
+
+getCity(jcities, "Yamoussoukro", "Ivory Coast", "Ilorin", "", 1.1, 3.2);
+
+getCity(jcities, "Kingston", "Jamaica", "Barranquilla", "", 0.8, 1.1);
+
+getCity(jcities, "Tokyo", "Japan", "Changsha", "", 2, 1.9);
+
+# getCity(jcities, "Amman", "Jordan", "", "", 0, 0);
+
+# getCity(jcities, "Astana", "Kazakhstan", "", "", 0, 0);
+
+getCity(jcities, "Nairobi", "Kenya", "Maputo", "", 2.3, 4.4);
+
+# getCity(jcities, "Bairiki", "Kiribati", "", "", 0, 0);
+
+# getCity(jcities, "Kuwait", "Kuwait", "", "", 0, 0);
+
+# getCity(jcities, "Bishkek", "Kyrgyzstan", "", "", 0, 0);
+
+# getCity(jcities, "Vientiane", "Laos", "", "", 0, 0);
+
+# getCity(jcities, "Riga", "Latvia", "", "", 0, 0);
+
+getCity(jcities, "Beirut", "Lebanon", "Valencia", "", 2.8, 3.7);
+
+# getCity(jcities, "Maseru", "Lesotho", "", "", 0, 0);
+
+# getCity(jcities, "Monrovia", "Liberia", "", "", 0, 0);
+
+# getCity(jcities, "Tripoli", "Libyan Arab Jamahiriya", "", "", 0, 0);
+
+# getCity(jcities, "Vaduz", "Liechtenstein", "", "", 0, 0);
+
+# getCity(jcities, "Vilnius", "Lithuania", "", "", 0, 0);
+
+# getCity(jcities, "Luxembourg [Luxemburg/L", "Luxembourg", "", "", 0, 0);
+
+# getCity(jcities, "Macao", "Macao", "", "", 0, 0);
+
+# getCity(jcities, "Skopje", "North Macedonia", "", "", 0, 0);
+
+getCity(jcities, "Antananarivo", "Madagascar", "Belo Horizonte", "", 1.5, 1.5;
+
+# getCity(jcities, "Lilongwe", "Malawi", "", "", 0, 0);
+
+getCity(jcities, "Kuala Lumpur", "Malaysia", "Palembang", "", 2.3, 2.8);
+
+# getCity(jcities, "Male", "Maldives", "", "", 0, 0);
+
+# getCity(jcities, "Bamako", "Mali", "", "", 0, 0);
+
+# getCity(jcities, "Valletta", "Malta", "", "", 0, 0);
+
+# getCity(jcities, "Dalap-Uliga-Darrit", "Marshall Islands", "", "", 0, 0);
+
+# getCity(jcities, "Fort-de-France", "Martinique", "", "", 0, 0);
+
+# getCity(jcities, "Nouakchott", "Mauritania", "", "", 0, 0);
+
+# getCity(jcities, "Port-Louis", "Mauritius", "", "", 0, 0);
+
+# getCity(jcities, "Mamoutzou", "Mayotte", "", "", 0, 0);
+
+# getCity(jcities, "Ciudad de M", "Mexico", "", "", 0, 0);
+
+# getCity(jcities, "Palikir", "Micronesia, Federated States of", "", "", 0, 0);
+
+# getCity(jcities, "Chisinau", "Moldova", "", "", 0, 0);
+
+# getCity(jcities, "Monaco-Ville", "Monaco", "", "", 0, 0);
+
+# getCity(jcities, "Ulan Bator", "Mongolia", "", "", 0, 0);
+
+# getCity(jcities, "Podgorica", "Montenegro", "", "", 0, 0);
+
+# getCity(jcities, "Plymouth", "Montserrat", "", "", 0, 0);
+
+# getCity(jcities, "Rabat", "Morocco", "", "", 0, 0);
+
+# getCity(jcities, "Maputo", "Mozambique", "", "", 0, 0);
+
+# getCity(jcities, "Rangoon (Yangon)", "Myanmar", "", "", 0, 0);
+
+# getCity(jcities, "Windhoek", "Namibia", "", "", 0, 0);
+
+# getCity(jcities, "Yaren", "Nauru", "", "", 0, 0);
+
+getCity(jcities, "Kathmandu", "Nepal", "Shenzhen", "", 1.7, -0.2);
+
+# getCity(jcities, "Amsterdam", "Netherlands", "Paris", "", 1.3, 3.4);
+
+# getCity(jcities, "Willemstad", "Netherlands Antilles", "", "", 0, 0);
+
+# getCity(jcities, "Noum", "New Caledonia", "", "", 0, 0);
+
+# getCity(jcities, "Wellington", "New Zealand", "", "", 0, 0);
+
+# getCity(jcities, "Managua", "Nicaragua", "", "", 0, 0);
+
+getCity(jcities, "Niamey", "Niger", "Ndjamena", "", 2.1, 3.9);
+
+# getCity(jcities, "Abuja", "Nigeria", "", "", 0, 0);
+
+# getCity(jcities, "Alofi", "Niue", "", "", 0, 0);
+
+# getCity(jcities, "Kingston", "Norfolk Island", "", "", 0, 0);
+
+# getCity(jcities, "Pyongyang", "North Korea", "", "", 0, 0);
+
+# getCity(jcities, "Belfast", "Northern Ireland", "", "", 0, 0);
+
+# getCity(jcities, "Garapan", "Northern Mariana Islands", "", "", 0, 0);
+
+getCity(jcities, "Oslo", "Norway", "Bratislava", "", 2.2, 5.6);
+
+# getCity(jcities, "Masqat", "Oman", "", "", 0, 0);
+
+getCity(jcities, "Islamabad", "Pakistan", "Rawalpindi", "", 2.4, 2.9);
+
+# getCity(jcities, "Koror", "Palau", "", "", 0, 0);
+
+getCity(jcities, "Gaza", "Palestine", "Alexandria", "", 2.1, 1.8);
+
+# getCity(jcities, "Ciudad de Panamá", "Panama", "", "", 0, 0);
+
+# getCity(jcities, "Port Moresby", "Papua New Guinea", "", "", 0, 0);
+
+# getCity(jcities, "Asunción", "Paraguay", "", "", 0, 0);
+
+# getCity(jcities, "Lima", "Peru", "", "", 0, 0);
+
+getCity(jcities, "Manila", "Philippines", "Rangoon", "", 1.5, 3.9);
+
+# getCity(jcities, "Adamstown", "Pitcairn", "", "", 0, 0);
+
+# getCity(jcities, "Warszawa", "Poland", "", "", 0, 0);
+
+getCity(jcities, "Lisbon", "Portugal", "Perth", "", 1.6, 3.3);
+
+# getCity(jcities, "San Juan", "Puerto Rico", "", "", 0, 0);
+
+getCity(jcities, "Doha", "Qatar", "Makkah", "", 2.3, 3.4);
+
+# getCity(jcities, "Saint-Denis", "Reunion", "", "", 0, 0);
+
+# getCity(jcities, "Bucuresti", "Romania", "", "", 0, 0);
+
+# getCity(jcities, "Moscow", "Russian Federation", "", "", 0, 0);
+
+getCity(jcities, "Kigali", "Rwanda", "Bujumbura", "", 2.5, 4.2);
+
+# getCity(jcities, "Jamestown", "Saint Helena", "", "", 0, 0);
+
+# getCity(jcities, "Basseterre", "Saint Kitts and Nevis", "", "", 0, 0);
+
+# getCity(jcities, "Castries", "Saint Lucia", "", "", 0, 0);
+
+# getCity(jcities, "Saint-Pierre", "Saint Pierre and Miquelon", "", "", 0, 0);
+
+# getCity(jcities, "Kingstown", "Saint Vincent and the Grenadines", "", "", 0, 0);
+
+# getCity(jcities, "Apia", "Samoa", "", "", 0, 0);
+
+# getCity(jcities, "San Marino", "San Marino", "", "", 0, 0);
+
+# getCity(jcities, "São Tomé", "Sao Tome and Principe", "", "", 0, 0);
+
+getCity(jcities, "Riyadh", "Saudi Arabia", "Medina", "", 1.8, 4.6);
+
+#------------------------
+
+getCity(jcities, "Edinburgh", "Scotland", "Paris", "", 0, 0);
+
+getCity(jcities, "Dakar", "Senegal", "", "", 0, 0);
+
+getCity(jcities, "Belgrade", "Serbia", "", "", 0, 0);
+
+getCity(jcities, "Victoria", "Seychelles", "", "", 0, 0);
+
+getCity(jcities, "Freetown", "Sierra Leone", "", "", 0, 0);
+
+getCity(jcities, "Singapore", "Singapore", "", "", 0, 0);
+
+getCity(jcities, "Bratislava", "Slovakia", "", "", 0, 0);
+
+getCity(jcities, "Ljubljana", "Slovenia", "", "", 0, 0);
+
+getCity(jcities, "Honiara", "Solomon Islands", "", "", 0, 0);
+
+getCity(jcities, "Mogadishu", "Somalia", "", "", 0, 0);
+
+getCity(jcities, "Pretoria", "South Africa", "", "", 0, 0);
+
+getCity(jcities, "null", "South Georgia and the South Sandwich Islands", "", "", 0, 0);
+
+getCity(jcities, "Seoul", "South Korea", "", "", 0, 0);
+
+getCity(jcities, "Juba", "South Sudan", "", "", 0, 0);
+
+getCity(jcities, "Madrid", "Spain", "", "", 0, 0);
+
+getCity(jcities, "null", "Sri Lanka", "", "", 0, 0);
+
+getCity(jcities, "Khartum", "Sudan", "", "", 0, 0);
+
+getCity(jcities, "Paramaribo", "Suriname", "", "", 0, 0);
+
+getCity(jcities, "Longyearbyen", "Svalbard and Jan Mayen", "", "", 0, 0);
+
+getCity(jcities, "Mbabane", "Swaziland", "", "", 0, 0);
+
+getCity(jcities, "Stockholm", "Sweden", "", "", 0, 0);
+
+getCity(jcities, "Bern", "Switzerland", "", "", 0, 0);
+
+getCity(jcities, "Damascus", "Syria", "", "", 0, 0);
+
+getCity(jcities, "Dushanbe", "Tajikistan", "", "", 0, 0);
+
+getCity(jcities, "Dodoma", "Tanzania", "", "", 0, 0);
+
+getCity(jcities, "Bangkok", "Thailand", "", "", 0, 0);
+
+getCity(jcities, "Kinshasa", "The Democratic Republic of Congo", "", "", 0, 0);
+
+getCity(jcities, "Lomé", "Togo", "", "", 0, 0);
+
+getCity(jcities, "Fakaofo", "Tokelau", "", "", 0, 0);
+
+getCity(jcities, "Nuku'alofa", "Tonga", "", "", 0, 0);
+
+getCity(jcities, "Port-of-Spain", "Trinidad and Tobago", "", "", 0, 0);
+
+getCity(jcities, "Tunis", "Tunisia", "", "", 0, 0);
+
+getCity(jcities, "Ankara", "Turkey", "", "", 0, 0);
+
+getCity(jcities, "Ashgabat", "Turkmenistan", "", "", 0, 0);
+
+getCity(jcities, "Cockburn Town", "Turks and Caicos Islands", "", "", 0, 0);
+
+getCity(jcities, "Funafuti", "Tuvalu", "", "", 0, 0);
+
+getCity(jcities, "Kampala", "Uganda", "", "", 0, 0);
+
+getCity(jcities, "Kyiv", "Ukraine", "", "", 0, 0);
+
+getCity(jcities, "Abu Dhabi", "United Arab Emirates", "", "", 0, 0);
+
+getCity(jcities, "London", "United Kingdom", "", "", 0, 0);
+
+getCity(jcities, "Washington", "United States", "", "", 0, 0);
+
+getCity(jcities, "null", "United States Minor Outlying Islands", "", "", 0, 0);
+
+getCity(jcities, "Montevideo", "Uruguay", "", "", 0, 0);
+
+getCity(jcities, "Toskent", "Uzbekistan", "", "", 0, 0);
+
+getCity(jcities, "Port-Vila", "Vanuatu", "", "", 0, 0);
+
+getCity(jcities, "Caracas", "Venezuela", "", "", 0, 0);
+
+getCity(jcities, "Hanoi", "Vietnam", "", "", 0, 0);
+
+getCity(jcities, "Road Town", "Virgin Islands, British", "", "", 0, 0);
+
+getCity(jcities, "Charlotte Amalie", "Virgin Islands, U.S.", "", "", 0, 0);
+
+getCity(jcities, "Cardiff", "Wales", "", "", 0, 0);
+
+getCity(jcities, "Mata-Utu", "Wallis and Futuna", "", "", 0, 0);
+
+getCity(jcities, "El-Aai", "Western Sahara", "", "", 0, 0);
+
+getCity(jcities, "Sanaa", "Yemen", "", "", 0, 0);
+
+getCity(jcities, "Lusaka", "Zambia", "", "", 0, 0);
+
+getCity(jcities, "Harare", "Zimbabwe", "", "", 0, 0);

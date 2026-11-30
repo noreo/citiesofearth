@@ -1,11 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ThreeJS Starter</title>
+    <title>Cities of earth, 2050</title>
+    <meta property="og:title" content="Cities of earth 2050" />
+    <meta property="og:image" content="https://citiesofearth.net/cities_of_earth_2050_thumb.jpg" />
+    <meta property="og:description" content="Temperature of cities in 2050, compare to 2022" />
+    <meta property="og:url" content="https://citiesofearth.net/" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+    <script>
+        function toggleLang(lang){
+            window.location.hash = '#'+lang;
+            window.location.reload();
+        }
+    </script>
+    <style>
+        body {
+            background-color: rgb(0, 10, 16);
+        }
+        
+        .initloader{
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color:rgba(255, 255, 255, 0.87);
+            position: absolute;
+            top:50%;
+            left:50%;
+            text-align: center;
+            transform: translate(-50%, -50%);
+        }
+        .overlay, .hidden, .footer{
+            display: none;
+        }
+    </style>
+    <!-- cities_of_earth_2050_thumb.jpg -->
 </head>
+
 <body>
+    <p class="initloader">Loading...</p>
+    <div class="overlay active">
+        <div class="innder-overlay">
+            <h1><a href="javascript:window.location.reload();" id="h1_title">Cities of earth, 2050</a></h1>
+            <div id="loader" class="lds-dual-ring"><span id="loaded">0%</span></div>
+            <div class="lang right"><a id="lang" href="javascript:toggleLang('fr')" rel="language">FR</a></div>
+        </div>
+    </div>
     <canvas class="webgl"></canvas>
+    <div class="hover_city_container">
+        <div class="hover_city">
+            <h4 id="hoverCity" class="hidden"></h4>
+        </div>
+    </div>
+    <div class="city-window hidden" id="window">
+        <div class="inner-city-window">
+            <div class="flex-grid header">
+                <div class="m-col">
+                    <div class="d-col city_container">
+                        <h2 id="c_name">City in 2050</h2>
+                    </div>
+                    <div class="d-col country_container">
+                        <p class="country" id="c_country"></p>
+                    </div>
+                </div>
+                <div class="col close m-visible">
+                    <a href="#">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M31.9998 9.41177L9.41175 32L8 30.5882L30.5881 8L31.9998 9.41177Z" fill="white" />
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M9.41193 8L32 30.5882L30.5882 32L8.00018 9.41176L9.41193 8Z" fill="white" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="flex-grid">
+                <div class="col">
+                    <hr>
+                </div>
+            </div>
+            <div class="flex-grid climatelike country_like">
+                <div class="col">
+                    <h3 id="l_like">Climate like</h3>
+                </div>
+                <div class="col result_container like_container">
+                    <div class="result">
+                        <h6 id="like" href="#">Loading...</h6>
+                        <p id="country_like">Loading...</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-grid climatelike">
+                <div class="col">
+                    <h3 id="l_temp_month">Temperature of warmest month</h3>
+                </div>
+                <div class="col result_container">
+                    <div class="resultbox" id="temp_month_box">
+                        <span id="temp_month"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-grid climatelike">
+                <div class="col">
+                    <h3 id="l_temp_ann">Annual Temperature</h3>
+                </div>
+                <div class="col result_container">
+                    <div class="resultbox" id="temp_ann_box">
+                        <span id="temp_ann"></span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="footer flex-grid">
+        <div class="col left"><a id="made_by" href="https://aurelienbercon.com/" target="_blank">Designed & made by Aurélien
+                Berçon</a>
+        </div>
+        <div class="col right">
+            <a href="https://lens.snapchat.com/79cde853fd284a22a645f2bf704533d0?sender_web_id=337728f6-81c3-40b8-987f-64d832011bea&device_type=desktop&is_copy_url=true"
+                target="_blank" rel="alternate">Snapchat Lens</a>
+            <a id="data_from" rel="alternate" href="https://hooge104.shinyapps.io/future_cities_app/" target="_blank">Data from Cities
+                Future</a>
+        </div>
+    </div>
+
 </body>
+
 </html>

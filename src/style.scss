@@ -1,0 +1,596 @@
+$body-color: rgb(36, 36, 36);
+
+$color-main-light: #CCFFC3;
+$color-main-main: #7CFF75;
+$color-main-dark: #064F02;
+$color-white: #FFFFFF;
+$color-white-text: rgba($color-white, 0.87);
+$color-background: rgba(1, 23, 35, 0.2);
+$color-error: #EC2B57;
+$color-warning: #E3A517;
+$color-info: #005B8B;
+
+$size-nxs: 0.25rem;
+$size-s: 0.5rem;
+$size-n: 1rem;
+$size-m: 1.5rem;
+$size-l: 2rem;
+$size-xl: 2.5rem;
+$size-xxl: 3rem;
+
+$grid-padding: $size-n;
+
+$timing: cubic-bezier(.88, .15, .21, .86);
+
+
+//NEON-CLUB-MUSIC_bold.woff
+@font-face {
+  font-family: "NEON";
+  src: url("../static/fonts/NEON-CLUB-MUSIC_bold.woff") format("woff"),
+    url("../static/fonts/NEON-CLUB-MUSIC_bold.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Effra Medium";
+  src: url("../static/fonts/Effra_Medium.woff") format("woff"),
+    url("../static/fonts/Effra_Medium.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Effra";
+  src: url("../static/fonts/Effra_Rg.woff") format("woff"),
+    url("../static/fonts/Effra_Rg.ttf") format("truetype");
+  font-weight: 400;
+}
+
+
+
+* {
+  box-sizing: border-box; //for flexbox grid
+}
+
+html {
+  font-size: 16px
+}
+
+html,
+body {
+  height: 100vh;
+  font-family: "Effra", Arial, Helvetica, sans-serif;
+  background-color: $body-color;
+  font-weight: 400;
+}
+
+.initloader {
+  display: none; //hide after initial loading (before JS load)
+}
+
+a {
+  color: $color-main-main;
+  text-decoration: underline;
+
+  &:hover {
+    color: $color-main-light;
+  }
+}
+
+.webgl {
+  position: fixed;
+  top: 0;
+  left: 0;
+  outline: none;
+}
+
+
+//Cities of earth 2050
+h1 {
+  font-family: "NEON", Arial, Helvetica, sans-serif;
+  color: $color-white-text;
+  font-weight: 400;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.overlay.active {
+  .innder-overlay {
+    width: 100%;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+    display: block;
+    .lang{
+      display: none;
+    }
+  }
+
+  h1 {
+    font-size: 5rem;
+    margin: 0 1rem 1rem 1rem;
+    text-shadow: 0px 0px 20px rgba(black, 0.4);
+    pointer-events: none;
+  }
+
+  .lds-dual-ring {
+    display: inline-block;
+  }
+
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 10, 16, 1);
+
+}
+
+.overlay {
+  z-index: 1;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 1rem;
+  box-sizing: border-box;
+  background-color: transparent;
+  display: block;
+  width: 100%;
+
+  .innder-overlay {
+    display: flex;
+  }
+
+  h1 {
+    font-size: $size-n;
+    opacity: 1;
+    width: auto;
+    flex: 1;
+  }
+
+  .lang {
+    flex: 1;
+    display: flex;
+    a {
+      margin-left: auto;
+      text-decoration: none;
+      color: $color-white;
+      &:hover{
+        color: $color-main-light;
+      }
+    }
+  }
+}
+
+.footer {
+  z-index: 1;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  opacity: 0;
+
+  a {
+    font-size: 0.75rem;
+    color: $color-white-text;
+    text-decoration: none;
+
+    &:hover {
+      color: $color-main-light;
+    }
+  }
+
+  .col.right {
+    a {
+      text-align: right;
+      display: inline;
+
+      &:first-child {
+        margin-left: auto;
+      }
+
+      margin-left: $size-n;
+    }
+
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+//GUI
+.dg.ac .dg.main.a {
+  top: 16px;
+  left: 16px;
+  position: absolute;
+
+  li {
+    margin-bottom: 0;
+  }
+}
+
+/* The animation code */
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* The element to apply the animation to */
+.txt_transition,
+.city-window:not(.hidden) h3,
+.city-window:not(.hidden) .resultbox {
+  animation-name: fade-in;
+  animation-duration: 499ms;
+  animation-timing-function: $timing;
+}
+
+.hover_city_container {
+  position: absolute;
+  top: $size-n;
+  left: 50%;
+
+  .hover_city {
+    position: relative;
+    left: -50%;
+  }
+
+  h4 {
+    font-size: $size-m;
+    margin: 0;
+    line-height: $size-m;
+    font-family: "NEON", Arial, Helvetica, sans-serif;
+    color: $color-main-light;
+    text-shadow: 0px 0px 20px rgba($color-main-light, 0.4);
+    // text-shadow: 0px 0px 20px rgba(255, 255, 255, 1);
+    // text-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
+
+    &.hidden {
+      display: none;
+    }
+  }
+
+}
+
+.city-window {
+  width: 100%;
+  max-width: 374px;
+  padding: $size-n;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  color: $color-white-text;
+
+  &.hidden {
+    display: none;
+  }
+
+
+  h2 {
+    font-size: $size-m;
+    margin: 0;
+    line-height: $size-m;
+    font-family: "NEON", Arial, Helvetica, sans-serif;
+    color: $color-main-main;
+    font-weight: 400;
+  }
+
+
+
+  h3,
+  h4 {
+    font-family: "Effra Medium", Arial, Helvetica, sans-serif;
+    font-weight: 400;
+  }
+
+  h3 {
+    font-size: $size-n;
+    margin: 0;
+    width: 100%;
+    overflow: hidden;
+    /* added animation property to show the character one at a time*/
+    animation: type steps(60, end);
+  }
+
+
+  @keyframes type {
+    from {
+      width: 0;
+    }
+  }
+
+  .header {
+    width: 100%;
+  }
+
+  .country {
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  hr {
+    border: 0 none;
+    border-top: 1px solid $color-white;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+
+  .col.close {
+    flex-basis: auto;
+    flex: 0;
+  }
+
+  .inner-city-window {
+    background-image: url("../static/background_modal.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-clip: border-box;
+    padding-left: $size-n;
+    padding-right: $size-s;
+    padding-top: $size-s + $size-n; //adding content padding
+    padding-bottom: $size-s + $size-n;
+    min-height: 321px;
+  }
+
+  .climatelike {
+    .result {
+      text-align: right;
+
+      p {
+        margin: 0;
+        font-size: 0.625rem;
+        text-transform: uppercase;
+      }
+
+
+    }
+
+    &.country_like {
+      h6 {
+        margin: 0;
+        display: block;
+        color: $color-main-main;
+        font-size: $size-n;
+        line-height: $size-n * 1.2;
+        font-family: "Effra", Arial, Helvetica, sans-serif;
+        font-weight: 400;
+
+      }
+
+      h3 {
+        margin-top: 0.1875rem; //3px
+      }
+
+      flex: 1;
+    }
+  }
+
+  .resultbox {
+    span {
+      font-size: 1.375rem;
+    }
+
+    &.error {
+      background-color: $color-error;
+    }
+
+    &.warning {
+      background-color: $color-warning;
+      color: $color-white;
+    }
+
+    padding: $size-nxs calc($size-s + 2px) $size-nxs $size-s;
+    background-color: $color-info;
+    transition: background-color 500ms $timing 500ms;
+
+
+    $notchSize: 8px;
+    clip-path: polygon(0% $notchSize,
+      $notchSize 0%,
+      100% 0%,
+      100% 0%,
+      100% calc(100% - $notchSize),
+      calc(100% - $notchSize) 100%,
+      0% 100%,
+      0% 100%);
+  }
+}
+
+
+
+/***
+flex grid
+***/
+
+.flex-grid {
+  display: flex;
+}
+
+.flex-grid .col,
+.flex-grid .m-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+
+  &.result_container {
+    flex: 0;
+    padding-left: 0;
+
+    div {
+      margin-left: auto;
+    }
+
+    &.like_container {
+      flex: 1;
+    }
+  }
+}
+
+.flex-grid-thirds {
+  display: flex;
+  justify-content: space-between;
+}
+
+.flex-grid-thirds .col {
+  width: 32%;
+}
+
+
+
+
+
+
+.flex-grid {
+  margin: 0 0 $grid-padding 0;
+
+  &.climatelike {
+    margin-bottom: $size-m;
+  }
+}
+
+.col,
+.m-col {
+  // background: salmon;
+  padding: 0 $grid-padding;
+}
+
+/***
+media
+***/
+
+
+
+/* Larger than mobile */
+@media (min-width: 400px) {
+  .flex-grid {
+    .m-col {
+      flex-direction: row;
+    }
+
+    .d-col {
+      flex: 1;
+
+      &.city_container{
+        flex: unset;
+      }
+
+      &.country_container {
+        flex: auto;
+        padding-left: 0;
+        display: flex;
+        justify-content: space-between;
+
+        .country {
+          font-size: 0.625rem;
+          margin-top: auto; //align bottom
+          line-height: 1.2;
+          font-weight: 400;
+          text-align: right;
+          margin-left: auto;
+        }
+      }
+    }
+
+  }
+
+  .m-visible {
+    display: none !important;
+  }
+
+  .city-window {
+    max-width: 18.5rem + $size-n * 2; //added padding
+    right: 0;
+    transform: none;
+    left: auto;
+  }
+
+  .inner-city-window {
+    background-image: url("../static/background_modal_desktop.svg");
+  }
+}
+
+
+//loader
+.lds-dual-ring {
+  // display: inline-block;
+  display: none;
+  width: 80px;
+  height: 80px;
+  position: relative;
+}
+
+.lds-dual-ring:after {
+  content: " ";
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 8px;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  border-color: #fff transparent #fff transparent;
+  animation: lds-dual-ring 1.2s linear infinite;
+  //adjust in center
+  position: relative;
+  left: -8px;
+  top: -4px;
+}
+
+#loaded {
+  color: $color-white-text;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  display: block;
+  width: 100%;
+}
+
+@keyframes lds-dual-ring {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* Larger than phablet (also point when grid becomes active) */
+@media (min-width: 550px) {}
+
+/* Larger than tablet */
+@media (min-width: 750px) {}
+
+/* Larger than desktop */
+@media (min-width: 1000px) {}
+
+/* Larger than Desktop HD */
+@media (min-width: 1200px) {
+  .city-window {
+    // max-width: 374px; //added padding
+    right: 1rem;
+    top: 1rem;
+  }
+
+  .hover_city_container {
+    top: 2rem;
+  }
+}

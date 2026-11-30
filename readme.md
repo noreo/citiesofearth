@@ -1,5 +1,4 @@
-# Three.js Starter
-Courtesy of Bruno Simon of https://threejs-journey.xyz/
+# Cities of earth, 2050
 
 ## Setup
 Download [Node.js](https://nodejs.org/en/download/).
